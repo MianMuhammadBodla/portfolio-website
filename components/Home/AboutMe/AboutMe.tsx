@@ -45,7 +45,7 @@ export default function AboutMe(props) {
             <div className="font-Header ">
               <span className="text-gray-400 ">
               {" "}
-               <span className="text-AAsecondary">Certified Cloud Applied Generative AI Engineer</span>{" "}</span> 
+               <span className="text-AAsecondary">Certified Agentic AI Engineer</span>{" "}</span> 
             </div>
                {/* <span className="text-AAsecondary">ENS Vision</span>, where I played a key role in releasing v2 of{" "}
                 <span className="text-AAsecondary">ENS Vision Marketplace</span> , my passion for web3 and continuous
